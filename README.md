@@ -1,18 +1,24 @@
-# Documentação do MLX Pilot
+# MLX Pilot Documentation
 
-Este repositório reúne as apresentações, as entregas acadêmicas e as evidências do desenvolvimento do MLX Pilot nos Projetos Integradores 3 e 4. O MLX Pilot é um aplicativo desktop para executar modelos locais, conversar com um agente e automatizar tarefas com canais, plugins e workflows. Quem quer instalar o aplicativo pode baixar a [versão 0.1.1 e os arquivos de verificação](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.1).
+English · [Português (Brasil)](README.pt-BR.md)
 
-## Apresentações e entregas
+This repository collects the presentations, academic deliverables, and development evidence for MLX Pilot from Integrative Projects 3 and 4. MLX Pilot is a desktop app for running local models, chatting with an agent, and automating tasks through channels, plugins, and workflows. To install the app, download [version 0.1.1 and its verification files](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.1).
 
-- **Apresentação final do TCC, de 7 de dezembro de 2026.** [PDF](Apresentacao_TCC/MLX-Pilot-TCC-final.pdf) · [PowerPoint](Apresentacao_TCC/MLX-Pilot-TCC-final.pptx).
-- **Apresentação de meio de semestre.** [PDF](Apresentacao_2/MLX_Pilot_Apresentacao.pdf) · [PowerPoint](Apresentacao_2/MLX_Pilot_Apresentacao.pptx) · [Fontes HTML](Apresentacao_2/Source_HTML).
-- **Apresentações anteriores.** [Versão de outubro](Apresentacao_Final) · [Apresentação inicial](MLX_Pilot_Apresentacao.pdf).
-- **Planejamento e registros.** [Visão](Entrega_01_vis%C3%A3o%20%28Markor%29.PDF) · [Backlog](Entrega_2_Backlog%20%28Markor%29.PDF) · [Sprints](Sprints%20%28Markor%29.PDF) · [Evidências por sprint](Evidencias_Detalhadas_por_Sprint_MLX_Pilot_260521_221100.pdf) · [Plano de trabalho](plano_trabalho_mlx_pilot.docx) · [Termo de anuência](Termo_Anuencia_MLX-Pilot.pdf).
-- **Governança e testes.** [Governança de IA](governanca-de-ia.pdf) · [Estratégia de testes](test-strategy.pdf) · [Apresentação da estratégia](Tests-Strategy_MLX_Pilot.pptx).
+The desktop defaults to English. Use **Language / Idioma** in the top bar to switch to Brazilian Portuguese. The choice persists after restart. The desktop interface reloads and saved work remains available.
 
-## Documentação técnica
+## Presentations and academic deliverables
 
-- [Entregas e validações do segundo semestre de 2026](docs/2026-12-08-retrospectiva-pi4.md) registra o estado do projeto em 8 de dezembro, com as versões distribuídas e as mudanças em revisão.
-- [Guia do aplicativo](https://github.com/MLX-Pilot/MLX-Pilot#readme) e [guia de desenvolvimento](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/README_DEV.md).
-- [Arquitetura do agente](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/agent_architecture.md), [protocolo de canais](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/channel-bridge-protocol-v1.md), [plataforma de plugins](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/plugin-platform.md) e [workflows](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/workflows.md).
-- [Relatório do release gate](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/release-gate-report.md) e [evidências da entrega de novembro](https://github.com/MLX-Pilot/MLX-Pilot/tree/main/docs/release-gate/evidence/2026-11-22).
+- **Final capstone presentation, December 7, 2026.** [PDF](Apresentacao_TCC/MLX-Pilot-TCC-final.pdf) · [PowerPoint](Apresentacao_TCC/MLX-Pilot-TCC-final.pptx).
+- **Midsemester presentation.** [PDF](Apresentacao_2/MLX_Pilot_Apresentacao.pdf) · [PowerPoint](Apresentacao_2/MLX_Pilot_Apresentacao.pptx) · [HTML source](Apresentacao_2/Source_HTML).
+- **Earlier presentations.** [October version](Apresentacao_Final) · [Initial presentation](MLX_Pilot_Apresentacao.pdf).
+- **Planning and records.** [Project vision](Entrega_01_vis%C3%A3o%20%28Markor%29.PDF) · [Backlog](Entrega_2_Backlog%20%28Markor%29.PDF) · [Sprints](Sprints%20%28Markor%29.PDF) · [Sprint evidence](Evidencias_Detalhadas_por_Sprint_MLX_Pilot_260521_221100.pdf) · [Work plan](plano_trabalho_mlx_pilot.docx) · [Consent form](Termo_Anuencia_MLX-Pilot.pdf).
+- **Governance and testing.** [AI governance](governanca-de-ia.pdf) · [Test strategy](test-strategy.pdf) · [Test strategy presentation](Tests-Strategy_MLX_Pilot.pptx).
+
+The academic materials are preserved in their original Portuguese.
+
+## Technical documentation
+
+- [Delivery and validation retrospective for the second half of 2026](docs/2026-12-08-retrospectiva-pi4.md) records the project state on December 8, including published versions and changes under review.
+- [App guide](https://github.com/MLX-Pilot/MLX-Pilot#readme) · [Development guide](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/README_DEV.md).
+- [Agent architecture](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/agent_architecture.md) · [Channel bridge protocol](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/channel-bridge-protocol-v1.md) · [Plugin platform](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/plugin-platform.md) · [Workflows](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/workflows.md).
+- [Release gate report](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/release-gate-report.md) · [November validation evidence](https://github.com/MLX-Pilot/MLX-Pilot/tree/main/docs/release-gate/evidence/2026-11-22).
