@@ -18,7 +18,7 @@ The academic materials are preserved in their original Portuguese.
 
 ## Technical documentation
 
-- [Delivery and validation retrospective for the second half of 2026](docs/2026-12-08-retrospectiva-pi4.md) records the project state on December 8, including published versions and changes under review.
+- [Delivery and validation retrospective for the second half of 2026](docs/2026-12-08-retrospectiva-pi4.md) records the published versions, validation results, and December integrations.
 - [App guide](https://github.com/MLX-Pilot/MLX-Pilot#readme) · [Development guide](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/README_DEV.md).
 - [Agent architecture](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/agent_architecture.md) · [Channel bridge protocol](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/channel-bridge-protocol-v1.md) · [Plugin platform](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/plugin-platform.md) · [Workflows](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/workflows.md).
 - [Release gate report](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/release-gate-report.md) · [November validation evidence](https://github.com/MLX-Pilot/MLX-Pilot/tree/main/docs/release-gate/evidence/2026-11-22).

@@ -2,7 +2,7 @@
 
 English · [Português (Brasil)](2026-12-08-retrospectiva-pi4.pt-BR.md)
 
-Updated December 8, 2026. This record covers MLX Pilot's development from August through the final capstone presentation. The reference for changes integrated into the app is [`main` at `0ad984a`](https://github.com/MLX-Pilot/MLX-Pilot/commit/0ad984a7fdf698d51a08ee2d548bea1a5ffb9291).
+Updated December 8, 2026. This record covers MLX Pilot's development from August through the final capstone presentation. The semester baseline is [`main` at `0ad984a`](https://github.com/MLX-Pilot/MLX-Pilot/commit/0ad984a7fdf698d51a08ee2d548bea1a5ffb9291). The December integrations are listed separately below.
 
 ## Changes integrated into the app
 
@@ -18,7 +18,7 @@ Updated December 8, 2026. This record covers MLX Pilot's development from August
 | Version | Publication date in Brasília | Changes |
 | --- | --- | --- |
 | [0.1.0](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.0) | November 22, 2026 | First distribution with the desktop agent, local inference, channel dashboard, Reading Notes, and Presentation Studio. |
-| [0.1.1](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.1) | November 22, 2026 | Resumable downloads, reuse of verified installations, progress and retries in the interface, and a readiness check for the selected provider. It also fixes provider fallback on Windows and recovers from a crash in the managed Ollama AMX backend on Linux x64. The release was built from `52f55c5`. Integration into `main` is tracked in [PR #73](https://github.com/MLX-Pilot/MLX-Pilot/pull/73). |
+| [0.1.1](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.1) | November 22, 2026 | Resumable downloads, reuse of verified installations, progress and retries in the interface, and a readiness check for the selected provider. It also fixes provider fallback on Windows and recovers from a crash in the managed Ollama AMX backend on Linux x64. The release was built from `52f55c5`. The runtime changes were merged into `main` in [PR #73](https://github.com/MLX-Pilot/MLX-Pilot/pull/73). |
 
 Both versions ship installers for macOS on Apple Silicon, Windows x64, and Debian/Ubuntu on AMD64 and ARM64, with SHA-256 checksums. The macOS and Windows packages were distributed unsigned. The 0.1.1 test archive includes recordings and reports for all four targets.
 
@@ -28,15 +28,14 @@ The end-of-semester revision passed 502 Rust tests, 51 interface tests, and eigh
 
 The final 0.1.1 revision passed 527 local Rust tests and eight release gate blocks. The team verified installation, a live model response, and reopening on macOS Apple Silicon, Windows x64, and Ubuntu AMD64 and ARM64. The Windows and Linux runners had no dedicated GPU. Testers with NVIDIA GPUs still need to validate those systems directly. [Revision CI](https://github.com/MLX-Pilot/MLX-Pilot/actions/runs/45088749741) · [Runtime validation](https://github.com/MLX-Pilot/MLX-Pilot/actions/runs/45088742686).
 
-## Changes under review
+## December integrations
 
-- **Apple Silicon detection.** PR #71 fixes chip identification on a physical Mac and brings the estimated memory bandwidth into line with the simulator. Validation on a Mac mini M4 with 24 GiB covered ARM64 and the detection path under Rosetta. [PR #71 and evidence](https://github.com/MLX-Pilot/MLX-Pilot/pull/71).
-- **Offline HTML capstone presentation.** PR #74 adds 18 slides, presenter notes, 13 captioned videos, and supporting examples to the app repository. The original files submitted to the panel are already available here. [PR #74](https://github.com/MLX-Pilot/MLX-Pilot/pull/74) · [Final PDF](../Apresentacao_TCC/MLX-Pilot-TCC-final.pdf) · [Final PowerPoint](../Apresentacao_TCC/MLX-Pilot-TCC-final.pptx).
-
-### Presentation Studio and Reading Notes
-
-- **Reading Notes.** The notebook revision adds an editorial cover, numbered references in catalog order, and a reading plan with notes. Longer titles or author lists get their own page for legibility. The notebook remains editable in the Studio. [PR #75](https://github.com/MLX-Pilot/MLX-Pilot/pull/75).
-- **Presentation Studio and Template Gallery.** The development version adds a side-by-side comparison layout and a 1280 × 720 HTML export stage that scales to the available space. The gallery lets users preview a template, select a local model, and open the generated deck as an editable Studio project. [PR #77](https://github.com/MLX-Pilot/MLX-Pilot/pull/77).
+- **Apple Silicon detection.** The app now identifies the physical Mac chip and uses the same memory bandwidth estimates as the simulator. Validation on a Mac mini M4 with 24 GiB covered ARM64 and the detection path under Rosetta. [PR #71 and evidence](https://github.com/MLX-Pilot/MLX-Pilot/pull/71).
+- **Offline HTML capstone presentation and bilingual guides.** The app repository now includes 18 slides, presenter notes, 13 captioned videos, supporting examples, and guides in English and Brazilian Portuguese. The original files submitted to the panel are also available here. [PR #74](https://github.com/MLX-Pilot/MLX-Pilot/pull/74) · [Final PDF](../Apresentacao_TCC/MLX-Pilot-TCC-final.pdf) · [Final PowerPoint](../Apresentacao_TCC/MLX-Pilot-TCC-final.pptx).
+- **Desktop language.** English is the default. The language picker switches the interface between English and Brazilian Portuguese and remembers the choice. [PR #78](https://github.com/MLX-Pilot/MLX-Pilot/pull/78).
+- **Generated files.** Git now ignores local statistics and Python bytecode. [PR #76](https://github.com/MLX-Pilot/MLX-Pilot/pull/76).
+- **Reading Notes.** The notebook revision adds an editorial cover, numbered references in catalog order, and a reading plan with notes. Longer titles or author lists get their own page, and the notebook remains editable in the Studio. The plugin interface and new notebooks support English and Brazilian Portuguese. [PR #75](https://github.com/MLX-Pilot/MLX-Pilot/pull/75) · [Reading Notes guide](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/plugins/reading-notes/README.md).
+- **Presentation Studio and Template Gallery.** The Studio now includes a side-by-side comparison layout and a 1280 × 720 HTML export stage that scales to the available space. The bilingual gallery lets users preview a template, select a local model, and open the generated deck as an editable Studio project. [PR #77](https://github.com/MLX-Pilot/MLX-Pilot/pull/77).
 
 ## Agent demonstration in the capstone
 

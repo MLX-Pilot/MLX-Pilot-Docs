@@ -16,7 +16,7 @@ O aplicativo abre em inglês por padrão. Use **Language / Idioma** na barra sup
 
 ## Documentação técnica
 
-- [Entregas e validações do segundo semestre de 2026](docs/2026-12-08-retrospectiva-pi4.pt-BR.md) registra o estado do projeto em 8 de dezembro, com as versões distribuídas e as mudanças em revisão.
-- [Guia do aplicativo](https://github.com/MLX-Pilot/MLX-Pilot#readme) e [guia de desenvolvimento](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/README_DEV.md).
-- [Arquitetura do agente](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/agent_architecture.md), [protocolo de canais](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/channel-bridge-protocol-v1.md), [plataforma de plugins](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/plugin-platform.md) e [workflows](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/workflows.md).
+- [Entregas e validações do segundo semestre de 2026](docs/2026-12-08-retrospectiva-pi4.pt-BR.md) registra as versões distribuídas, os resultados dos testes e as integrações de dezembro.
+- [Guia do aplicativo](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/README.pt-BR.md) e [guia de desenvolvimento](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/README_DEV.pt-BR.md).
+- [Arquitetura do agente](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/agent_architecture.pt-BR.md), [protocolo de canais](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/channel-bridge-protocol-v1.pt-BR.md), [plataforma de plugins](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/plugin-platform.pt-BR.md) e [workflows](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/workflows.pt-BR.md).
 - [Relatório do release gate](https://github.com/MLX-Pilot/MLX-Pilot/blob/main/docs/release-gate-report.md) e [evidências da entrega de novembro](https://github.com/MLX-Pilot/MLX-Pilot/tree/main/docs/release-gate/evidence/2026-11-22).
