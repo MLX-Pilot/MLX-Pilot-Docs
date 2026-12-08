@@ -2,7 +2,7 @@
 
 English · [Português (Brasil)](README.pt-BR.md)
 
-This repository collects the presentations, academic deliverables, and development evidence for MLX Pilot from Integrative Projects 3 and 4. MLX Pilot is a desktop app for running local models, chatting with an agent, and automating tasks through channels, plugins, and workflows. To install the app, download [version 0.1.1 and its verification files](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.1).
+This repository collects the presentations, academic deliverables, and development evidence for MLX Pilot from Integrative Projects 3 and 4. MLX Pilot is a desktop app for running local models, chatting with an agent, and automating tasks through channels, plugins, and workflows. To install the app, download the [latest release and its verification files](https://github.com/MLX-Pilot/MLX-Pilot/releases/latest).
 
 The desktop defaults to English. Use **Language / Idioma** in the top bar to switch to Brazilian Portuguese. The choice persists after restart. The desktop interface reloads and saved work remains available.
 
