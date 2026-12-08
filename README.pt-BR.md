@@ -2,7 +2,7 @@
 
 [English](README.md) · Português (Brasil)
 
-Este repositório reúne as apresentações, as entregas acadêmicas e as evidências do desenvolvimento do MLX Pilot nos Projetos Integradores 3 e 4. O MLX Pilot é um aplicativo desktop para executar modelos locais, conversar com um agente e automatizar tarefas com canais, plugins e workflows. Quem quer instalar o aplicativo pode baixar a [versão 0.1.1 e os arquivos de verificação](https://github.com/MLX-Pilot/MLX-Pilot/releases/tag/v0.1.1).
+Este repositório reúne as apresentações, as entregas acadêmicas e as evidências do desenvolvimento do MLX Pilot nos Projetos Integradores 3 e 4. O MLX Pilot é um aplicativo desktop para executar modelos locais, conversar com um agente e automatizar tarefas com canais, plugins e workflows. Quem quer instalar o aplicativo pode baixar a [versão mais recente e os arquivos de verificação](https://github.com/MLX-Pilot/MLX-Pilot/releases/latest).
 
 O aplicativo abre em inglês por padrão. Use **Language / Idioma** na barra superior para trocar para português do Brasil. A preferência é mantida após reiniciar. A interface recarrega e o trabalho salvo continua disponível.
 
